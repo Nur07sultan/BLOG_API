@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+/static/
+/media/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migrations (оставляем только файлы миграций, не папку)
+# !blog/migrations/*.py
+# !blog/migrations/__init__.py
+
+# Redis
+*.rdb
+
+# PostgreSQL
+*.sql
+*.dump
+
+# Email backend
+*.eml
+
+# Jupyter
+*.ipynb
